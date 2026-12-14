@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="#241e23" font-family="Arial, Helvetica, sans-serif">
+  <path fill="#ff73b7" d="M0 0H600V720H0z"/>
+  <path d="M0 0H600V315Q300 190 0 465Z"/>
+  <text x="35" y="106" fill="white" font-size="80" font-weight="bold" letter-spacing="-6">Easy Query</text>
+  <g transform="translate(296 491) rotate(-12)" fill="none" stroke="#241e23" stroke-width="57"><ellipse rx="186" ry="92" cy="-69"/><path d="M-186-65V62A186 92 0 0 0 186 62V-65M-186 0A186 92 0 0 0 186 0M71 29L215 172"/></g>
+</svg>

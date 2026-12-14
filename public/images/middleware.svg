@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="#191612" font-family="Arial, Helvetica, sans-serif">
+  <path fill="#ffcb42" d="M0 0H600V720H0z"/>
+  <g transform="rotate(35 300 360)"><path d="M30 200a135 135 0 0 1 270 0v320a135 135 0 0 1-270 0zm270 0a135 135 0 0 1 270 0v320a135 135 0 0 1-270 0z"/><circle fill="#ffcb42" cx="165" cy="520" r="74"/><circle fill="#ffcb42" cx="435" cy="200" r="74"/></g>
+</svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="#f7dfb0" font-family="Arial, Helvetica, sans-serif">
+  <path fill="#19583e" d="M0 0H600V720H0z"/>
+  <g stroke="#f7dfb0" stroke-width="3" fill="none"><ellipse cx="300" cy="360" rx="268" ry="320"/><ellipse cx="300" cy="360" rx="253" ry="305"/></g><text x="300" y="513" text-anchor="middle" font-family="Georgia,serif" font-size="479">€</text>
+</svg>

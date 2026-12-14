@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="#b7d6fa" font-family="Arial, Helvetica, sans-serif">
+  <path fill="#122cb3" d="M0 0H600V720H0z"/>
+  <defs><pattern id="p" x="0" y="0" width="150" height="150" patternUnits="userSpaceOnUse"><path d="M0 150A150 150 0 0 1 150 0V50A100 100 0 0 0 50 150ZM100 150A50 50 0 0 1 150 100V150Z"/></pattern></defs>
+  <path fill="url(#p)" d="M0 0H600V720H0Z"/>
+</svg>

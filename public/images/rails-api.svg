@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" fill="#f7dad5" font-family="Arial, Helvetica, sans-serif">
+  <path fill="#ce301d" d="M0 0H600V720H0z"/>
+  <defs><pattern id="a" width="100" height="100" patternUnits="userSpaceOnUse" patternTransform="rotate(-33)"><path d="M0 0H84L0 84Z"/></pattern></defs>
+  <path fill="url(#a)" d="M-100 0H700V720H-100z"/><circle cx="300" cy="362" r="189" fill="#ce301d"/>
+  <text x="300" text-anchor="middle" y="405" font-weight="bold" font-size="144" letter-spacing="-13">Rails</text>
+</svg>
