@@ -33,10 +33,10 @@ export type Project = {
 export const projects: readonly Project[] = [
   {
     slug: "web7",
-    name: "Web 7 Studio",
+    name: "WEB7Devs",
     category: "Web development",
     description:
-      "Web 7’s studio site pairs service pages with case studies and a project enquiry form.",
+      "The WEB7Devs site pairs service pages with case studies and a project enquiry form.",
     stack: ["Next.js", "TypeScript", "React"],
     repository: `${github}/Web-7-website`,
     website: "https://web7devs.com",
@@ -54,6 +54,16 @@ export const projects: readonly Project[] = [
         image: "/images/kitchen.webp",
         title: "Good Meals",
         body: "One of the studio’s case studies, a meal subscription site with a weekly menu.",
+      },
+      {
+        image: "/images/jose-acosta.webp",
+        title: "José Acosta",
+        body: "A monochrome developer portfolio featured in the studio’s work.",
+      },
+      {
+        image: "/images/web7-mark.webp",
+        title: "WEB7",
+        body: "The studio’s black and white wordmark.",
       },
       {
         title: "Enquiries",
@@ -74,6 +84,11 @@ export const projects: readonly Project[] = [
       "The TFT-AI application with an image area and prediction controls",
     tone: "blue",
     slides: [
+      {
+        image: "/images/confusion-matrix.webp",
+        title: "Confusion matrix",
+        body: "Each row shows the true label. The columns show the model’s predictions across seven classes.",
+      },
       {
         title: "Training",
         body: "TensorFlow trains a convolutional network and saves the model on the first run.",
@@ -178,12 +193,60 @@ export const projects: readonly Project[] = [
     tone: "sand",
     slides: [
       {
+        image: "/images/muji-icon.webp",
+        title: "Facturas Muji",
+        body: "The desktop app pairs a Next.js interface with a Rust file manager.",
+      },
+      {
         title: "Numbering",
         body: "Choose a prefix and a starting number, then reserve any numbers you need to skip.",
       },
       {
         title: "Undo",
         body: "Rust handles the file operations and can reverse the last batch of changes.",
+      },
+    ],
+  },
+  {
+    slug: "myhome",
+    name: "MyHome",
+    category: "Mobile app",
+    description:
+      "An iPhone remote for Google TV and Android TV. The phone talks to a companion app on the TV over home Wi-Fi.",
+    stack: ["React Native", "Expo", "Android TV"],
+    repository: `${github}/MyHome`,
+    image: "/images/myhome.webp",
+    imageAlt: "MyHome’s directional pad and playback controls",
+    tone: "blue",
+    slides: [
+      {
+        image: "/images/myhome-apps.webp",
+        title: "App shortcuts",
+        body: "Launch an app on the TV directly from the phone.",
+      },
+      {
+        image: "/images/myhome-mark.webp",
+        title: "Home Screen",
+        body: "The TV companion serves a web remote that can be saved to the iPhone Home Screen.",
+      },
+    ],
+  },
+  {
+    slug: "goals",
+    name: "Goals",
+    category: "Web app",
+    description:
+      "A personal goal tracker with individual profiles and Supabase authentication.",
+    stack: ["Next.js", "TypeScript", "Supabase"],
+    repository: `${github}/Goals`,
+    image: "/images/goals.webp",
+    imageAlt: "Goals artwork with green steps rising through a mountain range",
+    tone: "green",
+    slides: [
+      {
+        image: "/images/goals-mark.webp",
+        title: "Goals",
+        body: "Each user has a profile page with a personal URL.",
       },
     ],
   },
@@ -207,13 +270,20 @@ export const projects: readonly Project[] = [
   },
   {
     slug: "ai-coursework",
-    name: "Artificial intelligence",
+    name: "BIE-ZUM · Artificial Intelligence",
     category: "University work",
     description:
       "Java assignments for the artificial intelligence course at Czech Technical University.",
     stack: ["Java", "Artificial intelligence"],
     repository: `${github}/BIE-ZUM-Artificial-intelligence`,
     tone: "yellow",
+    slides: [
+      {
+        image: "/images/river-crossing.webp",
+        title: "River crossing",
+        body: "A handwritten search tree maps how a farmer can get a wolf, a goat and a cabbage across a river safely.",
+      },
+    ],
   },
   {
     slug: "dynamic-programming",
