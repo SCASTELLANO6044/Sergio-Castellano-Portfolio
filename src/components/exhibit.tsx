@@ -1,7 +1,9 @@
 "use client";
 
+import { gsap } from "gsap";
 import Image from "next/image";
-import { useEffect, useLayoutEffect, useState } from "react";
+import { type MouseEvent, useEffect, useLayoutEffect, useState } from "react";
+import { preconnect } from "react-dom";
 import type { Slide } from "@/lib/portfolio";
 
 function position(offset: number, count: number) {
@@ -11,7 +13,76 @@ function position(offset: number, count: number) {
   return offset < count / 2 ? "after" : "before";
 }
 
-export function Exhibit({ slides }: { slides: Slide[] }) {
+function openProject(event: MouseEvent<HTMLAnchorElement>) {
+  const link = event.currentTarget;
+  const image = link.querySelector("img");
+  if (
+    !image?.naturalWidth ||
+    event.metaKey ||
+    event.ctrlKey ||
+    event.shiftKey ||
+    event.altKey ||
+    matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) return;
+
+  event.preventDefault();
+  if (document.querySelector(".site-zoom")) return;
+
+  const { href, origin } = link;
+  preconnect(origin);
+  const { x, y, width } = image.getBoundingClientRect();
+  const ratio = image.naturalWidth / image.naturalHeight;
+  const fullWidth = Math.max(innerWidth, innerHeight * ratio);
+  const fullHeight = fullWidth / ratio;
+  const overlay = document.createElement("div");
+  const preview = image.cloneNode() as HTMLImageElement;
+  overlay.className = "site-zoom";
+  overlay.setAttribute("aria-hidden", "true");
+  overlay.append(preview);
+  document.body.append(overlay);
+
+  gsap.set(preview, {
+    width: fullWidth,
+    height: fullHeight,
+    transformOrigin: "top left",
+    x,
+    y,
+    scale: width / fullWidth,
+    autoRound: false,
+  });
+  const zoom = gsap.timeline({ onComplete: () => location.assign(href) });
+  zoom.to(overlay, { backgroundColor: "#000", duration: 0.5 });
+  zoom.to(
+    preview,
+    {
+      x: (innerWidth - fullWidth) / 2,
+      y: (innerHeight - fullHeight) / 2,
+      scale: 1,
+      duration: 0.85,
+      ease: "power3.inOut",
+    },
+    0,
+  );
+
+  window.addEventListener(
+    "pagehide",
+    () => {
+      zoom.kill();
+      overlay.remove();
+    },
+    { once: true },
+  );
+}
+
+export function Exhibit({
+  slides,
+  name,
+  repository,
+}: {
+  slides: Slide[];
+  name: string;
+  repository?: string;
+}) {
   const [active, setActive] = useState(0);
   const count = slides.length;
   const current = slides[active];
@@ -46,8 +117,36 @@ export function Exhibit({ slides }: { slides: Slide[] }) {
   return (
     <section aria-label="Project details">
       <div className="slides">
-        {slides.map(({ image, title, alt }, i) => {
+        {slides.map(({ image, title, alt, website }, i) => {
           const side = position((i - active + count) % count, count);
+          const advance = () => step(side === "previous" ? -1 : 1);
+          const content = image ? (
+            <Image
+              src={image}
+              width={website ? 1902 : 1200}
+              height={website ? 951 : 750}
+              alt={alt ?? title}
+              loading="eager"
+            />
+          ) : (
+            <span className="placard">{title}</span>
+          );
+          const href = website ?? repository;
+          if (image && href) {
+            const centered = side === "center";
+            return (
+              <a
+                key={i}
+                className={`slide ${side}`}
+                href={centered ? href : undefined}
+                aria-label={website ? `Visit ${name}` : `View ${name} on GitHub`}
+                aria-hidden={!centered}
+                onClick={centered ? openProject : advance}
+              >
+                {content}
+              </a>
+            );
+          }
           return (
             <button
               key={i}
@@ -55,19 +154,9 @@ export function Exhibit({ slides }: { slides: Slide[] }) {
               tabIndex={-1}
               disabled={count === 1}
               aria-hidden={i !== active}
-              onClick={() => step(side === "previous" ? -1 : 1)}
+              onClick={advance}
             >
-              {image ? (
-                <Image
-                  src={image}
-                  width={1200}
-                  height={750}
-                  alt={alt ?? title}
-                  loading="eager"
-                />
-              ) : (
-                <span className="placard">{title}</span>
-              )}
+              {content}
             </button>
           );
         })}

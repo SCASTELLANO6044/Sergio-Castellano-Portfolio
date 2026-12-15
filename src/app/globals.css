@@ -362,6 +362,29 @@ header nav a:not(.contact-link):is(:hover, [aria-current]) {
 .slide.center {
   view-transition-name: artwork;
 }
+a.slide {
+  grid-template: 100% / 100%;
+  cursor: pointer;
+}
+a.slide.center {
+  pointer-events: none;
+}
+a.slide.center img {
+  pointer-events: auto;
+}
+a.slide img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+.site-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  cursor: progress;
+}
 .slide.previous {
   transform: translate3d(-41vw, -16vh, 0) rotateY(45deg) scale(0.24);
 }

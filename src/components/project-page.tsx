@@ -6,6 +6,7 @@ export function ProjectPage({ project }: { project: Project }) {
   const slides = [
     {
       image: cover(project),
+      website: project.website,
       alt: project.imageAlt,
       title: project.category,
       body: project.description,
@@ -14,7 +15,12 @@ export function ProjectPage({ project }: { project: Project }) {
   ];
   return (
     <main className={`case ${project.tone}`} id="content">
-      <Exhibit key={project.slug} slides={slides} />
+      <Exhibit
+        key={project.slug}
+        slides={slides}
+        name={project.name}
+        repository={project.website ? undefined : project.repository}
+      />
       <div className="identity">
         <h1>{project.name}</h1>
         <p>{project.stack.join(" · ")}</p>

@@ -1,4 +1,5 @@
 const github = "https://github.com/SCASTELLANO6044";
+const goodMeals = "https://goodmeals.es/";
 
 export const profile = {
   name: "Sergio Castellano",
@@ -11,6 +12,7 @@ export const profile = {
 
 export type Slide = {
   image?: string;
+  website?: string;
   alt?: string;
   title: string;
   body: string;
@@ -157,16 +159,16 @@ export const projects: readonly Project[] = [
       "A weekly menu for a meal subscription service. Each dish opens on its own page.",
     stack: ["TypeScript", "CSS", "PHP"],
     repository: `${github}/Good-meals-website`,
-    website: "https://goodmeals.es/",
-    image: "/images/good-meals.webp",
-    imageAlt:
-      "A prepared meal in the Good Meals website's original hero photograph",
+    website: goodMeals,
+    image: "/images/kitchen.webp",
+    imageAlt: "The Good Meals homepage with a tray of chicken, rice and vegetables",
     tone: "green",
     slides: [
       {
-        image: "/images/kitchen.webp",
-        title: "Good Meals homepage",
-        body: "The homepage introduces the subscription and links to the weekly menu.",
+        image: "/images/good-meals.webp",
+        website: goodMeals,
+        title: "Homepage photography",
+        body: "The homepage opens with a single dish from the weekly menu.",
       },
       {
         image: "/images/meals.webp",
@@ -188,6 +190,7 @@ export const projects: readonly Project[] = [
       "A Windows tool for renaming invoice files in batches. Preview the new filenames before applying them.",
     stack: ["Tauri", "Rust", "Next.js"],
     repository: `${github}/Facturas-Muji`,
+    website: "https://facturas-muji.vercel.app/",
     image: "/images/facturas-muji.webp",
     imageAlt: "The Facturas Muji desktop application's file-renaming interface",
     tone: "sand",
@@ -206,6 +209,19 @@ export const projects: readonly Project[] = [
         body: "Rust handles the file operations and can reverse the last batch of changes.",
       },
     ],
+  },
+  {
+    slug: "important-topic",
+    name: "Important Topic",
+    category: "Interactive website",
+    description:
+      "A proposal in two buttons. Every time you choose No, the Yes button grows. Choosing Yes fills the screen with confetti.",
+    stack: ["Next.js", "React", "TypeScript"],
+    repository: `${github}/Important-topic`,
+    website: "https://important-topic.vercel.app/",
+    image: "/images/important-topic.webp",
+    imageAlt: "A proposal with Yes and No buttons above three photographs",
+    tone: "rose",
   },
   {
     slug: "myhome",
