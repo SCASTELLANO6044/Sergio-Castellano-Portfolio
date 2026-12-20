@@ -3,7 +3,7 @@ const goodMeals = "https://goodmeals.es/";
 
 export const profile = {
   name: "Sergio Castellano",
-  fullName: "Sergio Castellano Betancor",
+  fullName: "Sergio Teodoro Castellano Betancor",
   email: "sergiocastellanotrabajo@gmail.com",
   github,
   linkedin: "https://www.linkedin.com/in/sergiotcastellano/",

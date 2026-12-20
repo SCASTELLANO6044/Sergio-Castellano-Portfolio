@@ -16,9 +16,10 @@ export default function About() {
       <section>
         <h1>{profile.fullName}</h1>
         <p>
-          I’m a computer science engineer. I’ve built websites for a recording
-          studio in Gran Canaria and a meal delivery service, a SQL extension
-          for VS Code, and a desktop app for training image classifiers.
+          I’m a computer science engineer. I build websites with Next.js and
+          backend services with Java and Spring Boot. My projects include multiple
+          websites, an iPhone remote for Android TV, and a desktop app for 
+          training a model to classify images of skin lesions.
         </p>
         <div className="links">
           <a href="/projects/">Project index</a>
