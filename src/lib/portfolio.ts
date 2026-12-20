@@ -183,6 +183,30 @@ export const projects: readonly Project[] = [
     ],
   },
   {
+    slug: "aristeo",
+    name: "Aristeo",
+    category: "Web development",
+    description:
+      "A cheesecake menu for a bakery in Las Palmas de Gran Canaria. Customers choose a flavour and size, then request pickup via WhatsApp.",
+    stack: ["Next.js", "TypeScript", "GSAP"],
+    repository: `${github}/Aristeo`,
+    image: "/images/aristeo.webp",
+    imageAlt: "A slice of cheesecake beside an orange Aristeo box",
+    tone: "red",
+    slides: [
+      {
+        image: "/images/aristeo-menu.webp",
+        alt: "Pistachio and classic cheesecake slices on a café table",
+        title: "Menu",
+        body: "Each flavour lists prices by the slice and for three sizes of whole cake.",
+      },
+      {
+        title: "Pickup orders",
+        body: "An animated receipt shows the order before WhatsApp opens with a message asking the bakery to confirm availability.",
+      },
+    ],
+  },
+  {
     slug: "facturas-muji",
     name: "Facturas Muji",
     category: "Desktop software",
