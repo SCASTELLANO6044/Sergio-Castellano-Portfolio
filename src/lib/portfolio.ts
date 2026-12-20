@@ -74,6 +74,102 @@ export const projects: readonly Project[] = [
     ],
   },
   {
+    slug: "aristeo",
+    name: "Aristeo",
+    category: "Web development",
+    description:
+      "A cheesecake menu for a bakery in Las Palmas de Gran Canaria. Customers choose a flavour and size, then request pickup via WhatsApp.",
+    stack: ["Next.js", "TypeScript", "GSAP"],
+    repository: `${github}/Aristeo`,
+    image: "/images/aristeo.webp",
+    imageAlt: "A slice of cheesecake beside an orange Aristeo box",
+    tone: "red",
+    slides: [
+      {
+        image: "/images/aristeo-menu.webp",
+        alt: "Pistachio and classic cheesecake slices on a café table",
+        title: "Menu",
+        body: "Each flavour lists prices by the slice and for three sizes of whole cake.",
+      },
+      {
+        title: "Pickup orders",
+        body: "An animated receipt shows the order before WhatsApp opens with a message asking the bakery to confirm availability.",
+      },
+    ],
+  },
+  {
+    slug: "good-meals",
+    name: "Good Meals",
+    category: "Web development",
+    description:
+      "A weekly menu for a meal subscription service. Each dish opens on its own page.",
+    stack: ["TypeScript", "CSS", "PHP"],
+    repository: `${github}/Good-meals-website`,
+    website: goodMeals,
+    image: "/images/kitchen.webp",
+    imageAlt: "The Good Meals homepage with a tray of chicken, rice and vegetables",
+    tone: "green",
+    slides: [
+      {
+        image: "/images/good-meals.webp",
+        website: goodMeals,
+        title: "Homepage photography",
+        body: "The homepage opens with a single dish from the weekly menu.",
+      },
+      {
+        image: "/images/meals.webp",
+        title: "Meal selection",
+        body: "Customers can browse individual dishes before choosing a plan.",
+      },
+      {
+        image: "/images/menu.webp",
+        title: "Weekly menu",
+        body: "A sample week from the Good Meals kitchen.",
+      },
+    ],
+  },
+  {
+    slug: "myhome",
+    name: "MyHome",
+    category: "Mobile app",
+    description:
+      "An iPhone remote for Google TV and Android TV. The phone talks to a companion app on the TV over home Wi-Fi.",
+    stack: ["React Native", "Expo", "Android TV"],
+    repository: `${github}/MyHome`,
+    image: "/images/myhome.webp",
+    imageAlt: "MyHome’s directional pad and playback controls",
+    tone: "blue",
+    slides: [
+      {
+        image: "/images/myhome-apps.webp",
+        title: "App shortcuts",
+        body: "Launch an app on the TV directly from the phone.",
+      },
+      {
+        image: "/images/myhome-mark.webp",
+        title: "Home Screen",
+        body: "The TV companion serves a web remote that can be saved to the iPhone Home Screen.",
+      },
+    ],
+  },
+  {
+    slug: "ai-coursework",
+    name: "BIE-ZUM · Artificial Intelligence",
+    category: "University work",
+    description:
+      "Java assignments for the artificial intelligence course at Czech Technical University.",
+    stack: ["Java", "Artificial intelligence"],
+    repository: `${github}/BIE-ZUM-Artificial-intelligence`,
+    tone: "yellow",
+    slides: [
+      {
+        image: "/images/river-crossing.webp",
+        title: "River crossing",
+        body: "A handwritten search tree maps how a farmer can get a wolf, a goat and a cabbage across a river safely.",
+      },
+    ],
+  },
+  {
     slug: "tft-ai",
     name: "TFT-AI",
     category: "Machine learning",
@@ -152,61 +248,6 @@ export const projects: readonly Project[] = [
     ],
   },
   {
-    slug: "good-meals",
-    name: "Good Meals",
-    category: "Web development",
-    description:
-      "A weekly menu for a meal subscription service. Each dish opens on its own page.",
-    stack: ["TypeScript", "CSS", "PHP"],
-    repository: `${github}/Good-meals-website`,
-    website: goodMeals,
-    image: "/images/kitchen.webp",
-    imageAlt: "The Good Meals homepage with a tray of chicken, rice and vegetables",
-    tone: "green",
-    slides: [
-      {
-        image: "/images/good-meals.webp",
-        website: goodMeals,
-        title: "Homepage photography",
-        body: "The homepage opens with a single dish from the weekly menu.",
-      },
-      {
-        image: "/images/meals.webp",
-        title: "Meal selection",
-        body: "Customers can browse individual dishes before choosing a plan.",
-      },
-      {
-        image: "/images/menu.webp",
-        title: "Weekly menu",
-        body: "A sample week from the Good Meals kitchen.",
-      },
-    ],
-  },
-  {
-    slug: "aristeo",
-    name: "Aristeo",
-    category: "Web development",
-    description:
-      "A cheesecake menu for a bakery in Las Palmas de Gran Canaria. Customers choose a flavour and size, then request pickup via WhatsApp.",
-    stack: ["Next.js", "TypeScript", "GSAP"],
-    repository: `${github}/Aristeo`,
-    image: "/images/aristeo.webp",
-    imageAlt: "A slice of cheesecake beside an orange Aristeo box",
-    tone: "red",
-    slides: [
-      {
-        image: "/images/aristeo-menu.webp",
-        alt: "Pistachio and classic cheesecake slices on a café table",
-        title: "Menu",
-        body: "Each flavour lists prices by the slice and for three sizes of whole cake.",
-      },
-      {
-        title: "Pickup orders",
-        body: "An animated receipt shows the order before WhatsApp opens with a message asking the bakery to confirm availability.",
-      },
-    ],
-  },
-  {
     slug: "facturas-muji",
     name: "Facturas Muji",
     category: "Desktop software",
@@ -248,30 +289,6 @@ export const projects: readonly Project[] = [
     tone: "rose",
   },
   {
-    slug: "myhome",
-    name: "MyHome",
-    category: "Mobile app",
-    description:
-      "An iPhone remote for Google TV and Android TV. The phone talks to a companion app on the TV over home Wi-Fi.",
-    stack: ["React Native", "Expo", "Android TV"],
-    repository: `${github}/MyHome`,
-    image: "/images/myhome.webp",
-    imageAlt: "MyHome’s directional pad and playback controls",
-    tone: "blue",
-    slides: [
-      {
-        image: "/images/myhome-apps.webp",
-        title: "App shortcuts",
-        body: "Launch an app on the TV directly from the phone.",
-      },
-      {
-        image: "/images/myhome-mark.webp",
-        title: "Home Screen",
-        body: "The TV companion serves a web remote that can be saved to the iPhone Home Screen.",
-      },
-    ],
-  },
-  {
     slug: "goals",
     name: "Goals",
     category: "Web app",
@@ -307,23 +324,6 @@ export const projects: readonly Project[] = [
     stack: ["Ruby", "Rails"],
     repository: `${github}/Rails-API-with-Authentication`,
     tone: "red",
-  },
-  {
-    slug: "ai-coursework",
-    name: "BIE-ZUM · Artificial Intelligence",
-    category: "University work",
-    description:
-      "Java assignments for the artificial intelligence course at Czech Technical University.",
-    stack: ["Java", "Artificial intelligence"],
-    repository: `${github}/BIE-ZUM-Artificial-intelligence`,
-    tone: "yellow",
-    slides: [
-      {
-        image: "/images/river-crossing.webp",
-        title: "River crossing",
-        body: "A handwritten search tree maps how a farmer can get a wolf, a goat and a cabbage across a river safely.",
-      },
-    ],
   },
   {
     slug: "dynamic-programming",
