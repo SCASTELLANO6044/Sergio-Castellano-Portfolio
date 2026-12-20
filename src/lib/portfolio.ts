@@ -80,7 +80,7 @@ export const projects: readonly Project[] = [
     description:
       "A cheesecake menu for a bakery in Las Palmas de Gran Canaria. Customers choose a flavour and size, then request pickup via WhatsApp.",
     stack: ["Next.js", "TypeScript", "GSAP"],
-    repository: `${github}/Aristeo`,
+    repository: `https://aristeo-ten.vercel.app/`,
     image: "/images/aristeo.webp",
     imageAlt: "A slice of cheesecake beside an orange Aristeo box",
     tone: "red",
